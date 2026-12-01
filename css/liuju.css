@@ -11,6 +11,13 @@
   line-height: 1.7;
 }
 
+[data-theme='light'] #content-inner > #page.liuju-page {
+  background-color: rgba(255, 255, 255, .84);
+  border-radius: 8px;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
 [data-theme='dark'] #content-inner > #page.liuju-page { --liuju-accent: #92cefa; }
 
 .liuju-page [hidden] { display: none !important; }
